@@ -8,28 +8,8 @@ volta**, salvare il file e osservare che cosa succede nella pagina.
 
 ## 1. Prima di iniziare: i due file devono essere collegati
 
-Il progetto è composto da due file: 
-
-FileContiene
-**relazione_fisica.html**
-I contenuti: titoli, paragrafi, elenco, tabella e grafico
-**stile.css**
-Le regole che modificano l'aspetto dei contenuti
-
-I due file devono trovarsi nella stessa cartella. 
-
-Nel file HTML, dentro <head>, deve esserci questo collegamento: 
-
-html
-
 <link rel="stylesheet" href="stile.css">
 
-Usa il codice con cautela.
-
-Copia il testo del codice negli appunti.
-``` html
-<link rel="stylesheet" href="stile.css">
-```
 
 Se il foglio CSS si chiama in modo diverso, anche il valore di `href`
 deve essere aggiornato.
