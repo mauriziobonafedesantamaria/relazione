@@ -1,18 +1,27 @@
-# Guida CSS -- Personalizzare la relazione di fisica
+# Guida CSS – Personalizzare la relazione di fisica
 
-Questa guida accompagna il progetto **La legge di Hooke**. Spiega le
-regole CSS presenti nel file `stile.css` e mostra come modificarle.
+Questa guida accompagna il progetto **La legge di Hooke**. Spiega le regole CSS presenti nel file `stile.css` e mostra come modificarle per personalizzare la pagina.
 
-L'obiettivo non è copiare tutti gli esempi: è **cambiare un valore alla
-volta**, salvare il file e osservare che cosa succede nella pagina.
+L'obiettivo non è copiare tutti gli esempi, ma **cambiare un valore alla volta**, salvare il file e osservare in tempo reale che cosa succede nel browser.
 
-## 1. Prima di iniziare: i due file devono essere collegati
+## 1. Prima di iniziare: collegare i due file
 
+Il progetto è composto da due file principali:
+
+| File | Contiene |
+| :--- | :--- |
+| `relazione_fisica.html` | **I contenuti:** titoli, paragrafi, elenchi, tabella e grafico |
+| `stile.css` | **Lo stile:** le regole che modificano l'aspetto dei contenuti |
+
+> **Importante:** Entrambi i file devono trovarsi nella **stessa cartella**.
+
+Nel file `relazione_fisica.html`, all'interno del tag `<head>`, assicurati che sia presente questo collegamento:
+
+```html
 <link rel="stylesheet" href="stile.css">
+```
 
-
-Se il foglio CSS si chiama in modo diverso, anche il valore di `href`
-deve essere aggiornato.
+Se decidi di rinominare il foglio di stile, ricorda di aggiornare di conseguenza anche il valore dell'attributo `href`.
 
 ## 2. Come si scrive una regola CSS
 
