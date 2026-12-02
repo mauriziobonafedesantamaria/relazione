@@ -11,14 +11,14 @@ Il progetto è composto da due file principali:
 | File | Contiene |
 | :--- | :--- |
 | `relazione_fisica.html` | **I contenuti:** titoli, paragrafi, elenchi, tabella e grafico |
-| `stile.css` | **Lo stile:** le regole che modificano l'aspetto dei contenuti |
+| `style.css` | **Lo stile:** le regole che modificano l'aspetto dei contenuti |
 
 > **Importante:** Entrambi i file devono trovarsi nella **stessa cartella**.
 
 Nel file `relazione_fisica.html`, all'interno del tag `<head>`, assicurati che sia presente questo collegamento:
 
 ```html
-<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="style.css">
 ```
 
 Se decidi di rinominare il foglio di stile, ricorda di aggiornare di conseguenza anche il valore dell'attributo `href`.
